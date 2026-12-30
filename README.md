@@ -28,3 +28,9 @@ It includes TryHackMe challenges, personal labs, and practical exercises complet
 ## 🎯 Professional Goal
 
 My goal is to continuously improve my technical skills, gain practical experience, and build a professional career in IT, with a long-term focus on offensive security and penetration testing.
+
+## 📫 Connect With Me
+
+- **GitHub:** [omar-uvg7](https://github.com/omar-uvg7)
+- **LinkedIn:** www.linkedin.com/in/omar-conteh-732927263
+
